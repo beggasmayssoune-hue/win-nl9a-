@@ -1,0 +1,91 @@
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    color: rgb(0, 0,0);
+}  
+.table_row th{
+color: rgb(174, 24, 24);
+border:1px solid #e29a9a;
+}
+.table td{
+    flex-direction: row;
+    border: 1px solid #dcdcdc;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px;
+    padding:40px 40px;
+    margin-bottom: 50px;
+    border:1px solid #e29a9a;
+}
+.table{
+    border-collapse: collapse;
+    background-color: #dcdcdc;
+}
+.cll{
+    flex-direction: row;
+    border: 1px solid #dcdcdc;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px;
+    padding:40px 40px;
+    margin-bottom: 50px;
+    border:1px solid #e29a9a; 
+}
+.in_items:hover{
+    outline: 6px solid rgb(16, 4, 112);
+    transition-property:outline ;
+    transition-duration:5s;
+    transition-delay:1s;
+    transition-timing-function:ease-in;
+}
+.cl_info{
+    display: flex;
+    flex-direction:column;
+    border: 1px solid #eee4cb;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    padding: 49px 80px;
+    margin-bottom: 50px;
+    background-color:rgb(98, 151, 225);
+    width: min-content;
+    height: min-content;
+    border: none;
+}
+.cll{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    list-style-type: none;
+    align-items: center;
+    padding: 20px;
+    position:sticky;
+    top: 0px;
+    z-index: 100;
+    background-color: #f7a1a1;
+}
+.menu-items{
+    display:inline;
+    margin-right: 30px;
+    font-weight: 500;
+    color: #18748dd4;
+    padding: 10px 15px;
+    text-decoration: none;
+    outline: 1px solid rgb(78, 72, 122);
+    transition-property:outline ;
+    transition-duration:5s;
+    transition-delay:1s;
+    transition-timing-function:ease-in;
+}
+   
